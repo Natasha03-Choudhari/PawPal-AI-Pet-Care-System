@@ -1,0 +1,32 @@
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+venv_old/
+.venv/
+
+# Personal information and secrets
+.env
+.streamlit/secrets.toml
+
+# Excel temporary files
+.~lock*
+**/.~lock*
+
+# Personal documents
+assets/*.pdf
+
+# Personal user data - review before publishing
+data/01_user_profiles.xlsx
+database/*.db
+
+# IDE files
+.vscode/
+
+# Temporary files
+*.log
+.DS_Store
+*.zip
